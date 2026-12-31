@@ -93,7 +93,7 @@
     },
     {
         "country": "Bermuda",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "Bhutan",
@@ -121,7 +121,7 @@
     },
     {
         "country": "British Indian Ocean Territory",
-        "side": "left"
+        "side": "right"
     },
     {
         "country": "Brunei",
@@ -257,7 +257,7 @@
     },
     {
         "country": "England",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "El Salvador",
@@ -337,7 +337,7 @@
     },
     {
         "country": "Gibraltar",
-        "side": "left"
+        "side": "right"
     },
     {
         "country": "Greece",
@@ -625,7 +625,7 @@
     },
     {
         "country": "New Caledonia",
-        "side": "left"
+        "side": "right"
     },
     {
         "country": "New Zealand",
@@ -649,7 +649,7 @@
     },
     {
         "country": "Norfolk Island",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "North Korea",
@@ -657,7 +657,7 @@
     },
     {
         "country": "Northern Ireland",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "Northern Mariana Islands",
@@ -777,7 +777,7 @@
     },
     {
         "country": "Scotland",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "Senegal",
@@ -949,7 +949,7 @@
     },
     {
         "country": "Vanuatu",
-        "side": "left"
+        "side": "right"
     },
     {
         "country": "Venezuela",
@@ -965,15 +965,15 @@
     },
     {
         "country": "Virgin Islands, U.S.",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "Wales",
-        "side": "right"
+        "side": "left"
     },
     {
         "country": "Wallis and Futuna",
-        "side": "left"
+        "side": "right"
     },
     {
         "country": "Western Sahara",
