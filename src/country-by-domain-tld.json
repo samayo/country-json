@@ -281,7 +281,7 @@
     },
     {
         "country": "Faroe Islands",
-        "tld": null
+        "tld": ".fo"
     },
     {
         "country": "Fiji Islands",
@@ -553,7 +553,7 @@
     },
     {
         "country": "Micronesia, Federated States of",
-        "tld": null
+        "tld": ".fm"
     },
     {
         "country": "Moldova",
@@ -909,7 +909,7 @@
     },
     {
         "country": "United Kingdom",
-        "tld": ".gb"
+        "tld": ".uk"
     },
     {
         "country": "United States",
